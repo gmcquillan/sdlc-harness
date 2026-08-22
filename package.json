@@ -1,7 +1,7 @@
 {
-  "name": "sdlc-harness",
+  "name": "sdlc",
   "version": "0.7.1",
-  "description": "Human-gated SDLC pipeline for Claude Code: interview→spec, spec→GitHub issues, issue→implementation branch, PR review — with a 150k context tripwire and session handoff. Wraps superpowers and fable-harness skills.",
+  "description": "Human-gated SDLC pipeline: interview→spec, spec→GitHub issues, issue→implementation branch, PR review — with a 150k context tripwire and session handoff. Wraps superpowers and fable-harness skills. Works in Claude Code and pi.",
   "license": "MIT",
   "author": "Gavin McQuillan <gavin.mcquillan@gmail.com>",
   "repository": "https://github.com/gmcquillan/sdlc-harness",

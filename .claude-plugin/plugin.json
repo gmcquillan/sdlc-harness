@@ -1,6 +1,6 @@
 {
   "name": "sdlc",
-  "description": "Human-gated SDLC pipeline for Claude Code: interview→spec, spec→GitHub issues, issue→implementation branch, PR review — with a 150k context tripwire and session handoff. Wraps superpowers and fable-harness skills.",
+  "description": "Human-gated SDLC pipeline: interview→spec, spec→GitHub issues, issue→implementation branch, PR review — with a 150k context tripwire and session handoff. Wraps superpowers and fable-harness skills. Works in Claude Code and pi.",
   "version": "0.7.1",
   "author": {
     "name": "Gavin McQuillan",
